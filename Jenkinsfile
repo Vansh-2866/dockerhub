@@ -1,7 +1,10 @@
 pipeline {
     agent any
     tools { maven 'Maven3' }
-    environment { IMAGE = 'vansh028/myapp' }
+    environment {
+        IMAGE = 'vansh028/myapp'
+        PATH = "C:\\Program Files\\Docker\\Docker\\resources\\bin;${env.PATH}"
+    }
     stages {
         stage('Build JAR') {
             steps { bat 'mvn clean package' }
