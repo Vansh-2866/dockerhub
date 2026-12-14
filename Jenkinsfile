@@ -3,7 +3,7 @@ pipeline {
     tools { maven 'Maven3' }
     environment {
         IMAGE = 'vansh028/myapp'
-        PATH = "C:\\Program Files\\Docker\\Docker\\resources\\bin;${env.PATH}"
+        PATH = "C:\\Users\\Student-A\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;${env.PATH}"
     }
     stages {
         stage('Build JAR') {
