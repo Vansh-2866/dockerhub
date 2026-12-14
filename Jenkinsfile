@@ -14,7 +14,7 @@ pipeline {
         }
         stage('Push to Docker Hub') {
             steps {
-                withCredentials([usernamePassword(credentialsId: 'dockerhub-creds',
+                withCredentials([usernamePassword(credentialsId: 'dockerhub-creds1',
                         usernameVariable: 'DH_USER', passwordVariable: 'DH_PASS')]) {
                     bat 'echo %DH_PASS%| docker login -u %DH_USER% --password-stdin'
                     bat 'docker push %IMAGE%:%BUILD_NUMBER%'
